@@ -1,0 +1,33 @@
+
+#mobilemenu{
+    display: none;
+}
+.nav a{
+    cursor: pointer;
+}
+@media screen and (max-width: 800px){
+ 
+   #mobilemenu{
+    width: 100%;
+    margin: auto;
+    background-color: rgb(44, 44, 44);
+    display: flex;
+    flex-direction: column;
+    height: 0px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+#mobilemenu.active{
+    height: 250px;
+}
+#mobilemenu a{
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    
+}
+
+}
